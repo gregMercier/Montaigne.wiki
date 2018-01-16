@@ -49,6 +49,9 @@ More the flag is set, less it leaves opportunities for confusion or complication
 
 What is a CLI?
 
+
+
+
 An composite indicator, also called synthetic indicator, is an aggregate of valued individual
 indicators.
 In its simplest form, a composite indicator follows the linear representation and the example
