@@ -47,7 +47,7 @@ More the flag is set, less it leaves opportunities for confusion or complication
 
 ### What is a CLI?
 
-
+![](https://github.com/gregMercier/Montaigne/blob/master/CLI.png)
 
 
 An composite indicator, also called synthetic indicator, is an aggregate of valued individual
