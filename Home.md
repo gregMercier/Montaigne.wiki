@@ -258,7 +258,10 @@ messages containing a cat 2 and 10 messages containing a category 3
 The score will be: 50 * 10 + 40 * 10 + 10 * 10 = 1000
 
 
-Example for the calculation of the index number of categories amongst innovative messages:
+## Example for the calculation of the index number of categories amongst innovative messages:
+
+![](https://github.com/gregMercier/Montaigne/blob/master/index_number_of_categorie.png)
+
 
 For a number of messages, words and time intervals between identical messages, the
 cumulative sum of the different categories among the innovative messages is, for each
