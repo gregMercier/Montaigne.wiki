@@ -1,5 +1,3 @@
-#  Construction of a composite indicator
-
 ## Problematic:
 
 From a heterogeneous body at the level of the sources (social networking, Blog, National
