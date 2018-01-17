@@ -73,7 +73,7 @@ The process of building a composite indicator is structured in 3 phases:
 Represents the variation in time of the amount of statements in the report innovation of the
 person in the sphere of social media.
 
-- **** Component Categories addressed:
+**- Component Categories addressed:**
 
 Represents the categories involved in the speech of the character political and allows to
 benefit those who have a broader spectrum in their speech, in the field of innovation.
