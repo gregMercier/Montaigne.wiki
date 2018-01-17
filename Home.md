@@ -82,7 +82,7 @@ benefit those who have a broader spectrum in their speech, in the field of innov
 
 Represented by the frequency of the innovative messages for the same category
 
-# Problems encountered for the selection of this representative regularity component:
+## Problems encountered for the selection of this representative regularity component:
 
 Bias seems to appear in various media, indeed, data from the National Assembly represent
 possible interventions that on a weekly basis and not according to the desire of the political
@@ -104,14 +104,14 @@ Represents the involvement of the person to transmit, share innovative messages.
 This component will be mainly based on a twitter activity because on facebook the notion of
 love is not collected at the moment. This result in a media bias?
 
-# Problems encountered:
+## Problems encountered:
 
 Decomposed power speech innovative components was the subject of several brainstorming
 session, because it does not exist to my knowledge a literature on the subject.
 
-# 2 choose individual indicators for each of these components:
+# 2. choose individual indicators for each of these components:
 
-# Problems encountered:
+## Problems encountered:
 
 An indicator can be of different types (average, median, percentage,...)
 In our case study this indicator must transcribe an evolution in time.
@@ -121,9 +121,9 @@ For this reason, that the index of variation was chosen to model innovative spee
 An index is a statistical tool that allows to measure the evolution of a value (V) in time, from
 the same reference date (= baseline).
 
-How calculated the index of variation?
+#How calculated the index of variation?
 
-# principle.
+## principle.
 
 We choose a value of reference, called base, it is assumed equal to 100, then determines the
 relative variation of the other values in the following way:
@@ -140,7 +140,7 @@ Basic very bad (or good) values (or depreciation) other calculated indices then.
 - If the value is less than the reference value, the index variation becomes less than 100 but
 cannot be negative.
 
-(2) the choice of the base value.
+## The choice of the base value.
 
 The time T0, can be used as a variable reference, its value can be either the population mean
 or median (value that shares our population into 2 groups of same size)
@@ -152,7 +152,7 @@ This is a must-see in the descriptive analysis of the test database.
 
 RQ: Assessing the median, it is necessary to sort and store more data.
 
-3.enhance the individual indicators in an aggregative model.
+## 3.enhance the individual indicators in an aggregative model.
 
 There isn't to my knowledge of technique in this case to weigh these indicators.
 
