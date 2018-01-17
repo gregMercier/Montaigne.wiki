@@ -1,7 +1,6 @@
-# Construction of a composite indicator
+#  Construction of a composite indicator
 
-
-##Problematic:
+## Problematic:
 
 From a heterogeneous body at the level of the sources (social networking, Blog, National
 Assembly speech), he had to find a model able to quantify the part of the theme 'Innovation' in
@@ -9,7 +8,7 @@ the general discourse.
 
 From this perspective of modelling, the use of indicators appeared as justified.
 
-#Problems encountered:
+# Problems encountered:
 
 There are many tools able to synthesize an activity on social media to a group of people or
 summarize the activity of a person.
@@ -20,9 +19,9 @@ people.
 So the problem of comparability of speeches on various media (Twitter, blog, National
 Assembly,...) with inherently different properties.
 
-##Definition of indicator:
+## Definition of indicator:
 
-#What does an indicator?
+# What does an indicator?
 
 An indicator is a specific observable and measurable quantity that can be used to show the
 changes achieved or progress made by a program to achieve a specific effect.
@@ -34,7 +33,7 @@ The indicator must be focused, clear and specific.
 The indicator must be defined in precise terms and unambiguous describing clearly and
 exactly what is measured.
 
-#Problems encountered for the choice of indicators:
+# Problems encountered for the choice of indicators:
 
 In an ideal world, the indicators chosen for the purpose of monitoring and evaluation
 activities of the program are those who are considered as being of the highest quality and
@@ -46,7 +45,7 @@ For this the indicators used must be defined in clear terms
 
 More the flag is set, less it leaves opportunities for confusion or complications later.
 
-#What is a CLI?
+# What is a CLI?
 
 
 
@@ -60,7 +59,7 @@ CI n is the score of the composite in the unit n ,
 y in corresponds to the individual for the attribute flag i in the unit n ,
 w i Specifies the weight attached to the attribute i
 
-##Approach to construction of a composite indicator
+## Approach to construction of a composite indicator
 
 The process of building a composite indicator is structured in 3 phases:
 
@@ -68,7 +67,7 @@ The process of building a composite indicator is structured in 3 phases:
 2. choose individual indicators for each of these components;
 3. enhance the individual indicators in an aggregative model.
 
-#1. identify the components of our issue to be assessed;
+# 1. identify the components of our issue to be assessed;
 - ****semantics component:
 
 Represents the variation in time of the amount of statements in the report innovation of the
