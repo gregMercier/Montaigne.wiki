@@ -8,7 +8,7 @@ the general discourse.
 
 From this perspective of modelling, the use of indicators appeared as justified.
 
-# Problems encountered:
+### Problems encountered:
 
 There are many tools able to synthesize an activity on social media to a group of people or
 summarize the activity of a person.
@@ -21,7 +21,7 @@ Assembly,...) with inherently different properties.
 
 ## Definition of indicator:
 
-# What does an indicator?
+### What does an indicator?
 
 An indicator is a specific observable and measurable quantity that can be used to show the
 changes achieved or progress made by a program to achieve a specific effect.
@@ -33,7 +33,7 @@ The indicator must be focused, clear and specific.
 The indicator must be defined in precise terms and unambiguous describing clearly and
 exactly what is measured.
 
-# Problems encountered for the choice of indicators:
+### Problems encountered for the choice of indicators:
 
 In an ideal world, the indicators chosen for the purpose of monitoring and evaluation
 activities of the program are those who are considered as being of the highest quality and
@@ -45,7 +45,7 @@ For this the indicators used must be defined in clear terms
 
 More the flag is set, less it leaves opportunities for confusion or complications later.
 
-# What is a CLI?
+### What is a CLI?
 
 
 
@@ -67,7 +67,7 @@ The process of building a composite indicator is structured in 3 phases:
 2. choose individual indicators for each of these components;
 3. enhance the individual indicators in an aggregative model.
 
-# 1. identify the components of our issue to be assessed;
+## 1. identify the components of our issue to be assessed;
  **- semantics component:**
 
 Represents the variation in time of the amount of statements in the report innovation of the
@@ -82,7 +82,7 @@ benefit those who have a broader spectrum in their speech, in the field of innov
 
 Represented by the frequency of the innovative messages for the same category
 
-## Problems encountered for the selection of this representative regularity component:
+### Problems encountered for the selection of this representative regularity component:
 
 Bias seems to appear in various media, indeed, data from the National Assembly represent
 possible interventions that on a weekly basis and not according to the desire of the political
@@ -109,9 +109,9 @@ love is not collected at the moment. This result in a media bias?
 Decomposed power speech innovative components was the subject of several brainstorming
 session, because it does not exist to my knowledge a literature on the subject.
 
-# 2. choose individual indicators for each of these components:
+## 2. choose individual indicators for each of these components:
 
-## Problems encountered:
+### Problems encountered:
 
 An indicator can be of different types (average, median, percentage,...)
 In our case study this indicator must transcribe an evolution in time.
@@ -121,9 +121,9 @@ For this reason, that the index of variation was chosen to model innovative spee
 An index is a statistical tool that allows to measure the evolution of a value (V) in time, from
 the same reference date (= baseline).
 
-#How calculated the index of variation?
+## How calculated the index of variation?
 
-## principle.
+### principle.
 
 We choose a value of reference, called base, it is assumed equal to 100, then determines the
 relative variation of the other values in the following way:
@@ -140,7 +140,7 @@ Basic very bad (or good) values (or depreciation) other calculated indices then.
 - If the value is less than the reference value, the index variation becomes less than 100 but
 cannot be negative.
 
-## The choice of the base value.
+### The choice of the base value.
 
 The time T0, can be used as a variable reference, its value can be either the population mean
 or median (value that shares our population into 2 groups of same size)
@@ -188,9 +188,9 @@ confused)
 10% * Social Indicator
 (Index of changes in the number of Retweet)
 ```
-the innovation indicator is a composite indicator that the sum of different indicators.
+### the innovation indicator is a composite indicator that the sum of different indicators.
 
-Indicator semantics:
+**Indicator semantics:**
 
 - Index number of messages related to innovation (coefficient of 50%):
 
